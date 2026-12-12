@@ -1,4 +1,4 @@
-vicharak-firmware (0.1.5) UNRELEASED; urgency=medium
+vicharak-firmware (0.1.5) stable; urgency=medium
 
   * vicharak-firmware: Add Ampak AP6276S (SYN43756B0) WiFi and Bluetooth firmware
 
